@@ -1,4 +1,3 @@
-Welcome to the Java-blog wiki!
 > 代码示例：`java.lambda.LambdaExpression`
 
 # 1 本质
