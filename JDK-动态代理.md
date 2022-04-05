@@ -85,7 +85,7 @@ company.developSoftware();
 
 总结类图如下：
 
-![接口静态代理模式.drawio](JDK-代理/接口静态代理模式.drawio.svg)
+![接口静态代理模式.drawio](https://raw.githubusercontent.com/Xianhuii/it-blog/e9a4f6e33a7fbfe9f7ac02b9aae970adca087022/java/src/main/resources/docs/proxy/JDK-%E4%BB%A3%E7%90%86/%E6%8E%A5%E5%8F%A3%E9%9D%99%E6%80%81%E4%BB%A3%E7%90%86%E6%A8%A1%E5%BC%8F.drawio.svg)
 
 以上方式被称为静态代理模式，步骤如下：
 
@@ -529,7 +529,7 @@ return cons.newInstance(new Object[]{h});
 
 最终生成代理类的类图如下：
 
-![JDK动态代理](JDK-代理/JDK动态代理.svg)
+![JDK动态代理](https://raw.githubusercontent.com/Xianhuii/it-blog/e9a4f6e33a7fbfe9f7ac02b9aae970adca087022/java/src/main/resources/docs/proxy/JDK-%E4%BB%A3%E7%90%86/JDK%E5%8A%A8%E6%80%81%E4%BB%A3%E7%90%86.svg)
 
 # 3 实例
 
